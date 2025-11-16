@@ -1,0 +1,99 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+.navbar {
+    width: 100%;
+    height: 50px;
+    background: rgba(255,255,255,0.8);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 10px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Thợ lặn vẫn dùng CSS animation */
+.diver {
+    position: absolute;
+    width: 120px;
+}
+.diver1 { left: 200px; animation: diver1Move 8s ease-in-out infinite alternate; }
+.diver2 { left: 400px; animation: diver2Move 10s ease-in-out infinite alternate; }
+.diver3 { left: 600px; animation: diver3Move 12s ease-in-out infinite alternate; }
+
+@keyframes diver1Move { 0% {top:50px;} 50% {top:400px;} 100% {top:50px;} }
+@keyframes diver2Move { 0% {top:100px;} 50% {top:450px;} 100% {top:100px;} }
+@keyframes diver3Move { 0% {top:150px;} 50% {top:500px;} 100% {top:150px;} }
+
+/* Cá mập và rùa bơi bằng CSS animation */
+#shark {
+    position: absolute;
+    width: 250px;
+    left: 50px; top:400px;
+    animation: sharkMove 12s linear infinite alternate;
+}
+@keyframes sharkMove {
+    0% {left:50px; top:400px; transform: scaleX(1);}
+    25% {left:600px; top:350px; transform: scaleX(1);}
+    50% {left:900px; top:300px; transform: scaleX(1);}
+    75% {left:300px; top:400px; transform: scaleX(1);}
+    100% {left:50px; top:400px; transform: scaleX(1);}
+}
+
+#turtle {
+    position: absolute;
+    width: 180px;
+    left: 100px; top:600px;
+    animation: turtleMove 15s linear infinite alternate;
+}
+@keyframes turtleMove {
+    0% {left:100px; top:600px; transform: scaleX(1);}
+    25% {left:500px; top:550px; transform: scaleX(1);}
+    50% {left:800px; top:500px; transform: scaleX(1);}
+    75% {left:400px; top:550px; transform: scaleX(1);}
+    100% {left:100px; top:600px; transform: scaleX(1);}
+}
+
+.fish {
+  position: absolute;
+  width: 100px;
+  top: 100px;
+  transition: transform 0.5s;
+}
+
+/* Cá 1 */
+.fish1 {
+  left: 0;
+  animation: swim1 6s linear infinite alternate;
+}
+
+/* Cá 2 */
+.fish2 {
+  left: 60%;
+  animation: swim2 8s linear infinite alternate;
+}
+
+@keyframes swim1 {
+  0% { left: 0; top: 100px; transform: scaleX(1); }
+  50% { top: 150px; transform: scaleX(-1); } 
+  100% { left: 90%; top: 100px; transform: scaleX(-1); }
+}
+
+@keyframes swim2 {
+  0% { left: 60%; top: 120px; transform: scaleX(1); }
+  50% { top: 170px; transform: scaleX(-1); }
+  100% { left: 5%; top: 120px; transform: scaleX(-1); }
+}

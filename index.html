@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HỒ CÁ VUI NHỘN</title>
+    <link rel="stylesheet" href="stylehoca.css">
+</head>
+<body>
+<div class="navbar">
+    <button id="changeimg">CHANGE IMAGE</button>
+    <select id="music">
+        <option value="" selected disabled>--SELECT MUSIC--</option>
+        <option value="MEDIA/aquatic.mp3">aquatic</option>
+        <option value="MEDIA/asterisma.mp3">asterisma</option>
+        <option value="MEDIA/deep-mello.mp3">deep-mello</option>
+        <option value="MEDIA/ethereal-waves.mp3">ethereal-waves</option>
+        <option value="MEDIA/the-magic-pearl-chill-out.mp3">the-magic-pearl-chill-out</option>
+        <option value="MEDIA/little-fishes.mp3">little-fishes</option>
+    </select>
+    <button id="toggleMusic">ON</button>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+    <audio id="audioplayer" autoplay loop></audio>
+<div class="ocean"> 
+    <img src="PICTURE/aquarium/diver1.png" class="diver diver1">
+    <img src="PICTURE/aquarium/diver2.png" class="diver diver2">
+    <img src="PICTURE/aquarium/diver3.png" class="diver diver3">
+    <img src="PICTURE/aquarium/shark.png" id="shark">
+    <img src="PICTURE/aquarium/turtle.png" id="turtle">
+    <img src="PICTURE/aquarium/faintSchool.png" class="fish fish1">
+    <img src="PICTURE/aquarium/goldFishSchool.png" class="fish fish2">
+</div>
+<script src="jshoca.js"></script>
+</body>
+</html>
